@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727547691124",
+    "project_id": "gasolina-auditoria",
+    "storage_bucket": "gasolina-auditoria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727547691124:android:0072938f7c02d82adb5121",
+        "android_client_info": {
+          "package_name": "com.tuempresa.fuel_audit_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9t0zZYcqBc5laZ__wQVuWpCDoVPgr10g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

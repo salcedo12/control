@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "gasolina-auditoria",
+          "appId": "1:727547691124:android:0072938f7c02d82adb5121",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gasolina-auditoria",
+          "configurations": {
+            "android": "1:727547691124:android:0072938f7c02d82adb5121",
+            "ios": "1:727547691124:ios:64552580362dfa04db5121",
+            "macos": "1:727547691124:ios:64552580362dfa04db5121",
+            "web": "1:727547691124:web:760b1b4da7a31a25db5121",
+            "windows": "1:727547691124:web:bd9c7fd47d73abeddb5121"
+          }
+        }
+      }
+    }
+  },
+ 
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
